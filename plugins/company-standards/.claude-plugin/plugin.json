@@ -1,0 +1,8 @@
+{
+  "name": "company-standards",
+  "version": "0.1.0",
+  "description": "What every internal app must do: the fixed stack and app template, Entra ID sign-in, security baseline, personal-data rules, accessible UI, tests and deployment readiness.",
+  "author": { "name": "jakubikkamil" },
+  "repository": "https://github.com/jakubikkamil/aiplugins",
+  "keywords": ["standards", "security", "sso", "entra", "gdpr", "nextjs"]
+}

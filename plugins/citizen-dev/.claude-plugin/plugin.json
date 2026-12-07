@@ -1,0 +1,8 @@
+{
+  "name": "citizen-dev",
+  "version": "0.1.0",
+  "description": "Build an internal app by describing it in plain words. Asks only business questions, makes every technical decision itself, and follows company-standards. Install together with company-standards.",
+  "author": { "name": "jakubikkamil" },
+  "repository": "https://github.com/jakubikkamil/aiplugins",
+  "keywords": ["citizen developer", "no-code", "build app", "low-code"]
+}

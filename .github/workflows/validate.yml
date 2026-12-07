@@ -1,0 +1,33 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.13" }
+      - name: Repo rules (manifests, names, links)
+        run: python3 tools/validate.py
+      - name: Agent Skills spec (official skills-ref)
+        run: |
+          pip install -q "git+https://github.com/agentskills/agentskills#subdirectory=skills-ref"
+          for s in plugins/*/skills/*/; do skills-ref validate "$s"; done
+
+  template:
+    runs-on: ubuntu-latest
+    container:
+      image: mcr.microsoft.com/playwright:v1.65.2-noble # keep in step with @playwright/test in the template
+      options: --ipc=host
+    steps:
+      - uses: actions/checkout@v5
+      - name: Template + documented patterns pass the standards gate and browser tests
+        run: bash tools/template-steps.sh plugins/company-standards/skills/app-stack/assets/template tests/template-example

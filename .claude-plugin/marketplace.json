@@ -1,0 +1,28 @@
+{
+  "name": "aiplugins",
+  "owner": {
+    "name": "jakubikkamil"
+  },
+  "metadata": {
+    "description": "Company standards for AI agents: build internal apps the approved way. Works in Claude Code, GitHub Copilot (CLI and VS Code) and the OpenAgentic app factory.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "company-standards",
+      "source": "./plugins/company-standards",
+      "description": "What every internal app must do: the fixed stack and app template, Entra ID sign-in, security baseline, personal-data rules, accessible UI, tests and deployment readiness.",
+      "version": "0.1.0",
+      "category": "standards",
+      "keywords": ["standards", "security", "sso", "entra", "gdpr", "nextjs"]
+    },
+    {
+      "name": "citizen-dev",
+      "source": "./plugins/citizen-dev",
+      "description": "Build an internal app by describing it in plain words. Asks only business questions, makes every technical decision itself, and follows company-standards. Install together with company-standards.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": ["citizen developer", "no-code", "build app", "low-code"]
+    }
+  ]
+}

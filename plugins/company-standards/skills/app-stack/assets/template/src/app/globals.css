@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Company look: dark blue. Use these tokens only; never hard-code colours in components.
+   Every text/background pair below meets WCAG 2.2 AA contrast (≥ 4.5:1). */
+@theme {
+  --color-navy: #0b2545; /* header, footer, strong surfaces (white text: 15.4:1) */
+  --color-brand: #13315c; /* primary buttons, links, headings accent (white text: 13.0:1) */
+  --color-brand-foreground: #ffffff;
+  --color-accent: #1d4e89; /* hover states, highlights (white text: 8.4:1) */
+  --color-focus: #3b82f6; /* keyboard focus ring (≥ 3:1 on white and on navy) */
+  --color-surface: #f5f7fa; /* page background */
+  --color-muted: #4a5568; /* secondary text on surface/white (≥ 7.0:1) */
+  --color-danger: #b42318; /* errors, destructive actions (white text: 6.6:1) */
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Visible keyboard focus everywhere, on light and dark backgrounds (WCAG 2.4.7). */
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}

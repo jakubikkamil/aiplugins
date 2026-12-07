@@ -1,0 +1,15 @@
+# Deployment descriptor read by the company platform. Names only: values live in the secret store.
+name: company-app            # TODO(app): short kebab-case name, also used in the URL
+owner: TODO                  # TODO(app): email of the business owner
+port: 3000
+health: /api/health
+dataClassification: internal # public | internal | confidential | personal (highest in the app)
+env:
+  - BETTER_AUTH_URL
+  - DATABASE_URL
+  - ENTRA_TENANT_ID
+  - ENTRA_CLIENT_ID
+secrets:
+  - BETTER_AUTH_SECRET
+  - ENTRA_CLIENT_SECRET
+resources: { cpu: 250m, memory: 256Mi }
